@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+html { -webkit-tap-highlight-color: transparent; }
+body { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+.pb-safe { padding-bottom: max(env(safe-area-inset-bottom), 0.5rem); }

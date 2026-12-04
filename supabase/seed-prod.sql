@@ -4,7 +4,7 @@ declare ev uuid; j uuid; a uuid; g record; i int := 0;
 begin
   insert into events (name, join_code, flag_off_at, charity_name, charity_url, pen_start_times, status)
   values ('BYD Singapore International Marathon 2026', 'JNJHJY', '2026-12-06 04:30:00+08', 'MDDI for Good',
-          'https://www.giving.sg/donate/campaign/mddi-for-good-EOY-donation-drive', '{}'::jsonb, 'open')
+          'https://www.giving.sg/donate/campaign/mddi-for-good-EOY-donation-drive', '{"A":"04:27","B":"04:29","C":"04:32","D":"04:37","E":"04:42","F":"04:47","G":"04:52","H":"04:57","I":"05:10"}'::jsonb, 'open')
   returning id into ev;
 
   insert into checkpoints (event_id, seq, name, km, nominal_cutoff, is_finish) values
